@@ -1,0 +1,26 @@
+name: restash
+version: 1.0.0
+resolution: workspace
+description: >-
+  Stash is a key-value store abstraction with plain and cache driven semantics 
+  and support for a pluggable backend architecture.
+homepage: https://github.com/liemvu/restash
+repository: https://github.com/liemvu/restash
+issue_tracker: https://github.com/liemvu/restash/issues
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  # Flutter shared dependencies
+  meta: ^1.11.0
+  clock: ^1.1.1
+  async: ^2.11.0
+  # Other dependencies
+  equatable: ^2.0.5
+  uuid: ^4.4.0
+dev_dependencies:
+  # Flutter shared dependencies
+  test: ^1.24.9
+  # Other dependencies
+  lints: ^3.0.0

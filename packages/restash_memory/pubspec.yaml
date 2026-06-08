@@ -1,0 +1,21 @@
+name: restash_memory
+version: 1.0.0
+resolution: workspace
+description: >-
+  Memory storage extension for the stash API. Provides support to store vaults 
+  and caches in-memory
+homepage: https://github.com/liemvu/restash
+repository: https://github.com/liemvu/restash
+issue_tracker: https://github.com/liemvu/restash/issues
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  restash: ^1.0.0
+dev_dependencies:
+  # Flutter shared dependencies
+  test: ^1.24.9
+  # Other dependencies
+  lints: ^3.0.0
+  restash_test: ^1.0.0

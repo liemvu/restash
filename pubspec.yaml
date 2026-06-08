@@ -1,0 +1,24 @@
+name: restash_workspace
+publish_to: none
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dev_dependencies:
+  melos: ^7.0.0
+
+workspace:
+  - packages/restash
+  - packages/restash_memory
+  - packages/restash_objectbox
+  - packages/restash_secure_storage
+  - packages/restash_test
+
+melos:
+  scripts:
+    analyze:
+      run: dart analyze .
+      description: Static analysis across all packages.
+    test:
+      run: melos exec --dir-exists="test" -- "flutter test"
+      description: Run all test suites.
