@@ -1,6 +1,6 @@
 /// Standard caching API for Dart. Defines a common mechanism to create,
 /// access, update, and remove information from caches.
-library restash_api;
+library;
 
 import 'src/api/cache/cache.dart';
 import 'src/api/cache/cache_entry.dart';

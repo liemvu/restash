@@ -3,6 +3,7 @@ import 'package:restash/src/api/entry.dart';
 import 'vault_info.dart';
 
 /// The wrapper around the object that added to the vault
+// ignore: must_be_immutable
 class VaultEntry extends Entry<VaultInfo> {
   /// Builds a [VaultEntry]
   ///

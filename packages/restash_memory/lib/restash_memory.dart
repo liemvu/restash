@@ -1,5 +1,5 @@
 /// Provides a in-memory implementation of the Stash caching API for Dart
-library restash_memory;
+library;
 
 import 'package:restash_memory/src/memory/memory_store.dart';
 

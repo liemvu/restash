@@ -1,5 +1,5 @@
 /// Provides a Secure Storage implementation of the Stash API for Dart
-library restash_secure_storage;
+library;
 
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:restash/restash_api.dart';
@@ -12,7 +12,7 @@ export 'src/secure_storage_store.dart';
 
 /// Creates a [SecureStorageVaultStore]
 ///
-/// * [codec]: The [StoreCodec] used to convert to/from a Map<String, dynamic>` representation to a binary representation
+/// * [codec]: The [StoreCodec] used to convert to/from a `Map<String, dynamic>` representation to a binary representation
 /// * [iOptions]: optional iOS options
 /// * [aOptions]: optional Android options
 /// * [lOptions]: optional Linux options
@@ -33,7 +33,7 @@ Future<SecureStorageVaultStore> newSecureStorageVaultStore(
 
 /// Creates a [SecureStorageCacheStore]
 ///
-/// * [codec]: The [StoreCodec] used to convert to/from a Map<String, dynamic>` representation to a binary representation
+/// * [codec]: The [StoreCodec] used to convert to/from a `Map<String, dynamic>` representation to a binary representation
 /// * [iOptions]: optional iOS options
 /// * [aOptions]: optional Android options
 /// * [lOptions]: optional Linux options

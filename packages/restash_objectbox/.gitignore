@@ -1,0 +1,9 @@
+# ObjectBox native library + installer artifacts.
+# Downloaded locally (via objectbox-dart install.sh) to run unit tests.
+# Must never be committed or bundled into the published package — consumers
+# get the native library from objectbox_flutter_libs (Flutter) or their own
+# install step (pure Dart), per ObjectBox docs.
+download/
+lib/libobjectbox.dylib
+lib/libobjectbox.so
+objectbox.dylib

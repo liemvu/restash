@@ -65,7 +65,7 @@ abstract class Vault<T> extends Stash<T> {
 
   /// Listens for events of Type `T` and its subtypes.
   ///
-  /// The method is called like this: myVault.on<MyType>();
+  /// The method is called like this: `myVault.on<MyType>()`;
   ///
   /// If the method is called without a type parameter, the [Stream] contains every
   /// event of this [Vault].

@@ -1,5 +1,5 @@
 /// Stash msgpack codec implementation.
-library restash_msgpack;
+library;
 
 export 'src/msgpack/codec.dart';
 export 'src/msgpack/extension.dart';

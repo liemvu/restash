@@ -3,6 +3,7 @@ import 'package:restash/src/api/entry.dart';
 import 'cache_info.dart';
 
 /// The wrapper around the object that is added to the cache
+// ignore: must_be_immutable
 class CacheEntry extends Entry<CacheInfo> {
   /// The expiry time getter
   DateTime get expiryTime => info.expiryTime;

@@ -1,6 +1,7 @@
 import 'package:equatable/equatable.dart';
 
 /// Base class with all the info fields
+// ignore: must_be_immutable
 class Info with EquatableMixin {
   /// The key
   final String key;

@@ -1,6 +1,7 @@
 import 'package:restash/src/api/info.dart';
 
 /// Base class with all the info fields for the Cache
+// ignore: must_be_immutable
 class CacheInfo extends Info {
   /// Cache expiration time
   DateTime expiryTime;

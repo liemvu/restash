@@ -467,8 +467,8 @@ Future<T>
 ///
 /// * [tests]: The set of tests
 List<
-    Future<T> Function<I extends Info, E extends Entry<I>,
-        T extends Store<I, E>>(TestContext<I, E, T>)> _getTests<I, E, T>(
+    Future<T0> Function<I0 extends Info, E0 extends Entry<I0>,
+        T0 extends Store<I0, E0>>(TestContext<I0, E0, T0>)> _getTests<I, E, T>(
     {Set<StoreTest> tests = _storeTests}) {
   return [
     if (tests.contains(StoreTest.addEntry)) _storeAddEntry,

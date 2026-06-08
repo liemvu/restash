@@ -1,6 +1,7 @@
 import 'package:restash/src/api/info.dart';
 
 /// Base class with all the info fields for the Vault
+// ignore: must_be_immutable
 class VaultInfo extends Info {
   /// Builds a [VaultInfo]
   ///

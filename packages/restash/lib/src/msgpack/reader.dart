@@ -53,7 +53,7 @@ class MsgPackReader extends BytesReader {
   /// The reader mode
   final MsgPackReaderMode mode;
 
-  /// Implementation of the default decoder returns the Map<String, dynamic> without trying to convert it to a proper object
+  /// Implementation of the default decoder returns the `Map<String, dynamic>` without trying to convert it to a proper object
   static dynamic _defaultFromEncodable(Map<String, dynamic> encodable) =>
       encodable;
 
@@ -96,7 +96,7 @@ class MsgPackReader extends BytesReader {
   ///
   /// * [length]: The length of the encodable representation
   ///
-  /// Returns the Map<String, dynamic> representation of the encoded object
+  /// Returns the `Map<String, dynamic>` representation of the encoded object
   Map<String, dynamic> readJsonMap(int length) {
     final res = <String, dynamic>{};
     while (length > 0) {

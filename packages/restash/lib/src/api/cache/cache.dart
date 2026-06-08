@@ -69,7 +69,7 @@ abstract class Cache<T> extends Stash<T> {
 
   /// Listens for events of Type `T` and its subtypes.
   ///
-  /// The method is called like this: myCache.on<MyType>();
+  /// The method is called like this: `myCache.on<MyType>()`;
   ///
   /// If the method is called without a type parameter, the [Stream] contains every
   /// event of this [Cache].

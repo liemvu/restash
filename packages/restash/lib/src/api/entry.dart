@@ -16,6 +16,7 @@ enum EntryState {
   updatedInfo
 }
 
+// ignore: must_be_immutable
 abstract class Entry<T extends Info> with EquatableMixin {
   /// The info
   final T info;

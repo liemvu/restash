@@ -120,7 +120,7 @@ abstract class PersistenceStore<I extends Info, E extends Entry<I>>
   /// Creates a [PersistenceStore].
   ///
   /// * [codec]: The [StoreCodec] used to convert to/from a
-  /// Map<String, dynamic>` representation to a binary representation.
+  /// `Map<String, dynamic>` representation to a binary representation.
   PersistenceStore({StoreCodec? codec}) : codec = codec ?? const MsgpackCodec();
 
   /// Map of fromEncodable functions per partition

@@ -13,7 +13,7 @@ abstract class SecureStorageStore<I extends Info, E extends Entry<I>>
   /// Builds a [SecureStorageStore].
   ///
   /// * [_adapter]: The shared preferences adapter
-  /// * [codec]: The [StoreCodec] used to convert to/from a Map<String, dynamic>` representation to binary representation
+  /// * [codec]: The [StoreCodec] used to convert to/from a `Map<String, dynamic>` representation to binary representation
   SecureStorageStore(this._adapter, {super.codec});
 
   @override
@@ -195,7 +195,7 @@ class SecureStorageVaultStore extends SecureStorageStore<VaultInfo, VaultEntry>
   /// Builds a [SecureStorageVaultStore].
   ///
   /// * [adapter]: The secure storage store adapter
-  /// * [codec]: The [StoreCodec] used to convert to/from a Map<String, dynamic>` representation to binary representation
+  /// * [codec]: The [StoreCodec] used to convert to/from a `Map<String, dynamic>` representation to binary representation
   SecureStorageVaultStore(super.adapter, {super.codec});
 
   @override
@@ -243,7 +243,7 @@ class SecureStorageCacheStore extends SecureStorageStore<CacheInfo, CacheEntry>
   /// Builds a [SecureStorageCacheStore].
   ///
   /// * [adapter]: The secure storage store adapter
-  /// * [codec]: The [StoreCodec] used to convert to/from a Map<String, dynamic>` representation to binary representation
+  /// * [codec]: The [StoreCodec] used to convert to/from a `Map<String, dynamic>` representation to binary representation
   SecureStorageCacheStore(super.adapter, {super.codec});
 
   @override

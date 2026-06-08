@@ -1,5 +1,5 @@
 /// Provides testing support to third party extensions
-library restash_test;
+library;
 
 export 'src/harness/cache_harness.dart';
 export 'src/harness/harness.dart';
