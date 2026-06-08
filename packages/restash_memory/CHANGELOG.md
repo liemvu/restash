@@ -1,3 +1,11 @@
+## 1.0.0
+
+Forked from stash_memory 5.2.0. Renamed `stash_memory` -> `restash_memory` and
+retargeted at the `restash` core; Dart API symbols are unchanged (drop-in).
+
+- Version-locked at 1.0.0 with the `restash_*` family; latest stable
+  dependencies; 0 analyzer issues.
+
 ## 5.2.0
 
 - **BREAKING CHANGE**: Changed minimum dart sdk version

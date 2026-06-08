@@ -2,8 +2,8 @@ name: restash_objectbox
 version: 1.0.0
 resolution: workspace
 description: >-
-  Objectbox storage extension for the stash API. Provides support to store vaults 
-  and caches in a Objectbox database
+  ObjectBox storage backend for the restash key-value caching API. Persists
+  vaults and caches in an ObjectBox database. Drop-in fork of stash_objectbox.
 homepage: https://github.com/liemvu/restash
 repository: https://github.com/liemvu/restash
 issue_tracker: https://github.com/liemvu/restash/issues

@@ -2,8 +2,9 @@ name: restash
 version: 1.0.0
 resolution: workspace
 description: >-
-  Stash is a key-value store abstraction with plain and cache driven semantics 
-  and support for a pluggable backend architecture.
+  Restash is a Dart key-value store abstraction with plain (vault) and
+  cache-driven semantics and a pluggable backend architecture. Drop-in fork of
+  stash.
 homepage: https://github.com/liemvu/restash
 repository: https://github.com/liemvu/restash
 issue_tracker: https://github.com/liemvu/restash/issues

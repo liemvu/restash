@@ -1,3 +1,14 @@
+## 1.0.0
+
+Forked from stash 5.2.0. Renamed the package `stash` -> `restash`; all Dart API
+symbols are unchanged, so it is a drop-in replacement — swap
+`package:stash/...` imports for `package:restash/...`.
+
+- Migrated to a pub workspace (melos), versioned at 1.0.0 and cross-pinned with
+  the `restash_*` family.
+- Upgraded to the latest stable Dart/Flutter toolchain and dependencies
+  (lints 6.x); `dart analyze` reports 0 issues.
+
 ## 5.2.0
 
 - **BREAKING CHANGE**: Changed minimum dart sdk version

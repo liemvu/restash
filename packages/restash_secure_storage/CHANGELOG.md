@@ -1,3 +1,12 @@
+## 1.0.0
+
+Forked from stash_secure_storage 5.2.0. Renamed `stash_secure_storage` ->
+`restash_secure_storage` and retargeted at the `restash` core; Dart API symbols
+are unchanged (drop-in).
+
+- flutter_secure_storage on the latest stable 10.x (adapter unchanged).
+- Version-locked at 1.0.0 with the `restash_*` family; 0 analyzer issues.
+
 ## 5.2.0
 
 - **BREAKING CHANGE**: Changed minimum dart sdk version

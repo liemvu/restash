@@ -1,3 +1,13 @@
+## 1.0.0
+
+Forked from stash_objectbox 5.2.0. Renamed `stash_objectbox` ->
+`restash_objectbox` and retargeted at the `restash` core; Dart API symbols are
+unchanged (drop-in).
+
+- objectbox, objectbox_generator and flat_buffers on the latest stable;
+  `objectbox.g.dart` regenerated to match.
+- Version-locked at 1.0.0 with the `restash_*` family; 0 analyzer issues.
+
 ## 5.2.0
 
 - **BREAKING CHANGE**: Changed minimum dart sdk version

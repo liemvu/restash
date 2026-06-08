@@ -2,8 +2,8 @@ name: restash_secure_storage
 version: 1.0.0
 resolution: workspace
 description: >-
-  Secure storage extension for the stash API. Provides support to store vaults 
-  and caches in secure storage
+  Secure storage backend for the restash key-value caching API, backed by
+  flutter_secure_storage. Drop-in fork of stash_secure_storage.
 homepage: https://github.com/liemvu/restash
 repository: https://github.com/liemvu/restash
 issue_tracker: https://github.com/liemvu/restash/issues

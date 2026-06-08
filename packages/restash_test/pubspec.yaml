@@ -2,8 +2,8 @@ name: restash_test
 version: 1.0.0
 resolution: workspace
 description: >-
-  Provides the testing support needed in order to implement extensions to the base stash
-  package
+  Shared conformance test harness for building storage backend extensions to
+  the restash key-value caching API. Drop-in fork of stash_test.
 homepage: https://github.com/liemvu/restash
 repository: https://github.com/liemvu/restash
 issue_tracker: https://github.com/liemvu/restash/issues
